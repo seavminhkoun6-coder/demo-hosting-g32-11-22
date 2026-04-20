@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container{
+        width: 80%;
+        height: 100%;
+        text-align: center;
+        background-color: rgb(223, 25, 170);
+        margin: auto;
+    }
+    #MG-2{
+        width: 100%;
+        height: 70px;
+        text-align: center;
+        background-color: rgb(251, 251, 251);
+        margin: auto;
+    }
+    .have-1{
+        width: 100%;
+        height: 70px;
+        background-color: aqua;
+        
+    }
+    .have-2{
+        background-color: bisque;
+        width: 100%;
+        height: 100%;
+        align-items: center;
+    }
+    .have-3{
+        background-color: darkkhaki;
+        width: 100%;
+        height: 700px;
+    }
+    .have-4{
+        width: 50%;
+        height: 100%;
+        background-color: rgb(255, 255, 255);
+    }
+    .have-5{
+        background-color: azure;
+        width: 50%;
+        height: 100%;
+    }
+    #MG-1{
+        width: 120px;
+        height: 40px;
+        background: linear-gradient(135deg, #8f5aec, #d94040);
+        border-radius: 10px;
+        border: none;
+        font-size: larger; 
+    }
+    #MG-3{
+        width: 100%;
+        height: 100%;
+        background-color: rgb(11, 41, 41);
+
+    }
+    #MG-4{
+        width: 100%;
+        display: flex;
+        background-color: rgb(42, 211, 51);
+        /* padding: 1px ;
+        border: 2px solid rgb(170, 170, 229); */
+        height: 100%;
+    }
+    .have-6{
+        background-color: rgb(255, 255, 255);
+        width: 100%;
+        height: 450px;
+        border: 1px solid black;
+    }
+    #MG-6{
+        display: flex;
+        width: 100px;
+        padding-left: 120px;
+        gap: 30px;
+        
+    }
+    #MG-5{
+        width: 100%;
+        height: 90px;
+        background-color: rgb(255, 255, 255);
+        /* ********** */
+        display: flex;           
+        justify-content: center; 
+        align-items: center;
+        
+    }
+    .have-7{
+        background-color: rgb(248, 251, 250);
+        height: 330px;
+    }
+    .have-8{
+        background-color: rgb(255, 255, 255);
+        width: 100%;
+        height: 990px;
+        border: 1px solid black;
+    }
+    #MG-7{
+        width: 100%;
+        height: 90px;
+        background-color: rgb(255, 255, 255);
+        /* ********** */
+        display: flex;           
+        justify-content: center; 
+        align-items: center;
+    }
+    #MG-8{
+        display: flex;
+        width: 100px;
+        padding-left: 120px;
+        gap: 30px;
+    }
+    .have-9{
+        background-color: rgb(248, 248, 248);
+        height: 400px;
+        border: 1px solid black;
+    }
+    #MG-9{
+        display: flex;
+        width: 100%;          
+        justify-content: center; 
+        align-items: center;
+        gap: 30px;
+        background-color: #ffffff;
+        height: 500px;
+       
+    }
+    .have-10{
+        background-color: rgb(254, 254, 254);
+        width: 300px;
+        height: 400px;
+        border: 1px solid black;
+    }
+    #MG-10{
+        border: 1px solid black;
+    }
+    #MG-11{
+        background-color: aliceblue;
+        width: 70%;
+        height: auto;        /* ប្តូរពី 500px មក auto ដើម្បីឱ្យវាហាប់តាមមាតិកា */
+        margin: 0 auto;      /* ដាក់ឱ្យនៅកណ្ដាលឆ្វេងស្តាំ */
+    
+    /* គន្លឹះដើម្បីឱ្យឡើងលើរូបភាព */
+        position: relative;  
+        margin-top: -750px;  /* កែលេខនេះ (ឧទាហរណ៍ -150px) រហូតដល់វាឡើងដល់កន្លែងដែលអ្នកចង់បាន */
+        /* z-index: 10;         ធានាថាវាស្ថិតនៅពីលើរូបភាព មិនមែននៅពីក្រោមរូបភាព */
+    
+    /* បន្ថែមសោភ័ណភាពបន្តិច */
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+        
+
+    }
+    .have-11{
+        width: 100%;       /* ប្រអប់មានទំហំពេញទទឹង */
+        height: 60px;
+        margin: 0 auto;    /* លុបអក្សរ "ត" ចេញ ដើម្បីឱ្យវាដើរត្រឹមត្រូវ */
+        text-align: center; /* បន្ថែមបន្ទាត់នេះ ដើម្បីឱ្យអក្សរ Contact Us មកកណ្ដាល */
+        /* ប្រសិនបើអ្នកចង់ឱ្យអក្សរមកកណ្ដាលតាមកម្ពស់ (Vertical) ផងដែរ៖ */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .have-12{
+        width: 100%;
+    }
+    #MG-12{
+        width: 99%;
+        height: 100px;
+        background-color: #0e0c27;
+        position: relative;  
+        margin-top: 250px;
+        left: 5.5px;
+        
+        display: flex;           /* បើក Flexbox */
+        justify-content: center; /* ដាក់ឱ្យនៅកណ្ដាលតាមដេក (ឆ្វេង-ស្តាំ) */
+        align-items: center;
+        color: white;
+        
+        
+        
+    }
+
+</style>
+<body>
+    <div class="container">
+        <div class="have-1">
+            <table class="have-2">
+                <tr>
+                    <td>
+                        <input type="text" name="" id="">
+                    </td>
+                    <td>
+                        <div>
+                            <a href="#">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                            <a href="#">Portfolio</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                            <a href="#">Our Service</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                            <a href="#">Contact Us</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <nav>
+            <table class="have-3">
+                <tr class="have-4">
+                    <td class="have-5">
+                        <h1>We help you to solve your <br> Busissness Problem</h1><br>
+                        <button id="MG-1"> Click me</button>
+                    </td>
+                    <td>
+                        <img src="https://media.licdn.com/dms/image/v2/D5622AQH3_EWkPsBBOg/feedshare-shrink_800/feedshare-shrink_800/0/1681359081449?e=2147483647&v=beta&t=fPMD6ZOzBnCy3euGhrBrbbF6oicyJXmniwf2QHn7zr0" alt="" width="100%" height="100%">
+                    </td>
+                </tr>
+                <tr id="MG-2">
+                    <td colspan="2">
+                        <div>
+                            <h1>Porfolio</h1>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </nav> 
+        <div id="MG-3">
+            <nav id="MG-4">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJTHe4yJ2cS1jJ1cZSMdcQ52M4ldb5TRf-Xg&s"alt="" width="300px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8DSwRn3ROntHJx06gsRhZKS4o4W3eI0eQFA&s" alt=""  width="300px" >
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1OY-NCrx2Aa98ogDM2hCHd2QShG-LtLh7gg&s" alt=""  width="300px" >
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJTHe4yJ2cS1jJ1cZSMdcQ52M4ldb5TRf-Xg&s" alt=""  width="300px"> 
+            </nav>
+            <nav id="MG-4">
+                <img src="https://i.pinimg.com/736x/e8/b1/54/e8b15468884df900530a804ab844cab7.jpg" alt="" width="300px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpp7Mjp56bctU3vFFKDUPEXsYE-JAx0f_cKA&s" alt="" width="300px">
+                <img src="https://i.pinimg.com/236x/43/86/ce/4386ce33ecc94849fe74abd695b58419.jpg" alt="" width="300px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS19HZ_Bd0GtwCFGr3MwMsFvR6udUgInFH-CA&s" alt="" width="300px">
+            </nav>
+            <div class="have-6">
+                <nav id="MG-5">
+                    <h1>Our Team</h1><br/>
+                </nav>
+                <div id="MG-6">
+                    <nav class="have-7">
+                        <img src="https://image.thmeythmey.com/pictures/2023/04/10/c__1_.jpg" alt="" width="300px" height="200px">
+                        <br/>
+                        <h3>John Doe</h3>
+                        <p>Frontend Developer</p>
+                    </nav>
+                    <nav class="have-7">
+                        <img src="https://oss5.tnaot.com/tnaot/image/2022/04/13/a90338f4ce3a4f35894049095dfb3c32.png" alt="" width="300px" height="200px">
+                        <br/>
+                        <h3>John Doe</h3>
+                        <p>Frontend Developer</p>
+                    </nav>
+                    <nav class="have-7">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJR0axw051I9LTWNduggkHYPBj0U_OicsNUA&s" alt="" width="300px" height="200px">
+                        <br/>
+                        <h3>John Doe</h3>
+                        <p>Frontend Developer</p>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <div class="have-8">
+                <nav id="MG-7">
+                    <h1>Our Service</h1><br/>
+                </nav>
+                <div id="MG-8">
+                    <nav class="have-9">
+                        <img src="https://image.thmeythmey.com/pictures/2023/04/10/c__1_.jpg" alt="" width="300px" height="200px">
+                        <br/>
+                        <h3>Digital Services</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus, reiciendis? Odit placeat ex minima at distinctio? Quidem illum temporibus minus animi, nostrum recusandae magnam maiores sint molestias libero enim aliquid!</p>
+                    </nav>
+                    <nav class="have-9">
+                        <img src="https://oss5.tnaot.com/tnaot/image/2022/04/13/a90338f4ce3a4f35894049095dfb3c32.png" alt="" width="300px" height="200px">
+                        <br/>
+                        <h3>Creative Idea</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloremque quos blanditiis similique sequi vitae dolore, omnis iure ratione esse quasi in minima illum tempore beatae ab nesciunt iste, hic distinctio!</p>
+                    </nav>
+                    <nav class="have-9">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJR0axw051I9LTWNduggkHYPBj0U_OicsNUA&s" alt="" width="300px" height="200px">
+                        <br/>
+                        <h3>Interior Design</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam possimus quis, nam repudiandae voluptatem rerum a fugit. Ullam eligendi, corporis laudantium exercitationem esse reiciendis repudiandae, voluptatibus ea unde in quos.</p>
+                    </nav>
+                </div>
+                <div id="MG-9">
+                    <nav class="have-10">
+                        <img src="https://image.thmeythmey.com/pictures/2023/04/10/c__1_.jpg" alt="" width="300px" height="200px">
+                        <br/>
+                        <h3>Digital Services</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus, reiciendis? Odit placeat ex minima at distinctio? Quidem illum temporibus minus animi, nostrum recusandae magnam maiores sint molestias libero enim aliquid!</p>
+                    </nav>
+                    <nav class="have-10">
+                        <img src="https://oss5.tnaot.com/tnaot/image/2022/04/13/a90338f4ce3a4f35894049095dfb3c32.png" alt="" width="300px" height="200px">
+                        <br/>
+                        <h3>Creative Idea</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloremque quos blanditiis similique sequi vitae dolore, omnis iure ratione esse quasi in minima illum tempore beatae ab nesciunt iste, hic distinctio!</p>
+                    </nav>
+                    <nav class="have-10">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJR0axw051I9LTWNduggkHYPBj0U_OicsNUA&s" alt="" width="300px" height="200px">
+                        <br/>
+                        <h3>Interior Design</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam possimus quis, nam repudiandae voluptatem rerum a fugit. Ullam eligendi, corporis laudantium exercitationem esse reiciendis repudiandae, voluptatibus ea unde in quos.</p>
+                    </nav>
+                </div>
+            </div>
+        </nav>
+        <div id="MG-10">
+            <img src="https://ezstatic1.ezweb.online/ezweb_2157/soem-panha/entertainment/jol-chhung.jpg" alt="" width="100%" height="860px">
+        </div>
+        <nav id="MG-11">
+            <div class="have-11">
+                <h3>Contact Us</h3>
+            </div>
+            <table>
+                <tr>
+                    <td>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;First Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+                    </td>
+                    <td>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;First Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="text">
+                    </td>
+                    <td>
+                        <input type="text">
+                    </td><br/><br/>
+                </tr>
+                <tr>
+                    <td>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;First Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+                    </td>
+                    <td>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;First Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="text">
+                    </td>
+                    <td>
+                        <input type="text">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;First Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <textarea name="mx" id="mx">
+
+                        </textarea>
+                    </td>
+                </tr>
+            </table>
+        </nav>
+        <div id="MG-12">
+            <h3>Website created with by YOUR_TEAM_NUMBER</h3>
+        </div>
+    </div>
+</body>
+</html>
